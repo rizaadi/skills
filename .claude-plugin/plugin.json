@@ -1,0 +1,15 @@
+{
+  "name": "riza",
+  "description": "Agent skills that Riza writes and uses in daily work.",
+  "author": {
+    "name": "Riza Adi Kurniawan",
+    "url": "https://rizaadikurniawan.com"
+  },
+  "repository": "https://github.com/rizaadi/skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "android",
+    "adb"
+  ]
+}

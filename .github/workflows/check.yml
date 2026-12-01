@@ -1,0 +1,24 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: shellcheck
+        run: shellcheck skills/*/scripts/*.sh
+
+      - name: Install skills-ref
+        # Pinned to a commit: skills-ref has no release on PyPI.
+        run: pip install "skills-ref @ git+https://github.com/agentskills/agentskills@83021e2be457a9b6679148719c1f6074f0ad975e#subdirectory=skills-ref"
+
+      - name: skills-ref validate
+        run: |
+          for dir in skills/*/; do
+            skills-ref validate "$dir"
+          done

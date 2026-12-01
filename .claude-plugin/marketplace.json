@@ -1,0 +1,15 @@
+{
+  "name": "rizaadi",
+  "description": "Riza Adi Kurniawan's agent skills.",
+  "owner": {
+    "name": "Riza Adi Kurniawan",
+    "url": "https://rizaadikurniawan.com"
+  },
+  "plugins": [
+    {
+      "name": "riza",
+      "source": "./",
+      "description": "Agent skills that Riza writes and uses in daily work."
+    }
+  ]
+}
